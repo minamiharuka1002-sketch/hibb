@@ -1,0 +1,167 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-title {
+        background-image: url(love.jpg);
+        background-size: cover;
+        background-position: center;
+
+}
+
+.whole-section {
+    width: 65%;
+    margin: 0 auto;
+
+    
+}
+
+.whole-section-survey {
+    width: 65%;
+    margin: 0 auto;
+}
+
+.main-title {
+    font-size: 25px;
+    font-weight: bold;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+
+    color: rgb(35, 35, 35);
+
+    font-family: 'Times New Roman', Times, serif;
+
+
+}
+
+.main-subtitle {
+    font-size: 16px;
+    margin-top: 100px;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.line-pic {
+    width: 150px;
+    
+}
+
+.line-container {
+
+    display: flex;
+    
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 150px;
+
+}
+
+.second-subtitle {
+        font-size: 18px;
+    margin-top: 100px;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.highlight-second {
+    color: rgb(255, 95, 80);
+    font-size: 25px;
+
+}
+
+.highlight {
+    color: rgb(255, 95, 80);
+
+}
+
+
+.hero-title {
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+
+    background-color: rgb(191, 191, 191);
+    background-blend-mode: multiply;
+
+    color: white;
+
+    height: 800px;
+
+    margin-bottom: 200px;
+
+    font-family: 'Times New Roman', Times, serif;
+
+    
+}
+
+.tips-subtitle {
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 20px;
+}
+
+.tips-title {
+    font-size: 35px;
+
+    font-weight: bold;
+
+    text-align: center;
+}
+
+.letter {
+    text-align: center;
+
+    background-color: rgb(255, 252, 236);
+
+    padding: 30px;
+
+    border-radius: 50px;
+}
+
+.kirby {
+    width: 100px;
+}
+
+.kirby-container {
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    margin-top: 30px;
+
+    margin-bottom: 100px;
+}
+
+@media (max-width: 700px) {
+
+    .whole-section {
+        width: 85%;
+    }
+    
+    .tips-title {
+        font-size: 20px;
+    }
+    .tips-subtitle  {
+        font-size: 13px;
+    }
+    .hero-title {
+        height: 600px;
+    }
+}
